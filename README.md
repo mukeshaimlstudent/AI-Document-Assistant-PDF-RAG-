@@ -1,0 +1,2 @@
+# AI-Document-Assistant-PDF-RAG-
+TEXT CHUNKING ,EMEDDING 
